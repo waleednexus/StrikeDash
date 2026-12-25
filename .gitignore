@@ -1,0 +1,32 @@
+# Dependencies and build outputs
+node_modules/
+.next/
+out/
+build/
+target/
+
+# Environment files
+.env
+.env.*
+*.env
+*.env.*
+!.env.example
+
+# Local credentials and private key material
+credentials*.json
+secrets*.json
+service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+
+# Local-only files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
