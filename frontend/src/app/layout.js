@@ -1,18 +1,10 @@
-import { Barlow_Condensed, Manrope } from "next/font/google";
 import "./globals.css";
 import "../styles/strikedash.css";
 
-const display = Barlow_Condensed({
-  subsets: ["latin"],
-  weight: ["500", "600", "700", "800", "900"],
-  variable: "--font-display",
-});
-
-const body = Manrope({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-  variable: "--font-body",
-});
+const fontVariables = {
+  "--font-display": '"Arial Narrow", "Roboto Condensed", "Liberation Sans Narrow", sans-serif',
+  "--font-body": '"Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif',
+};
 
 export const metadata = {
   title: "MIDNIGHT RACER | StrikeDash",
@@ -29,7 +21,7 @@ export const viewport = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${display.variable} ${body.variable}`}>
+    <html lang="en" style={fontVariables}>
       <body>{children}</body>
     </html>
   );

@@ -1,0 +1,27 @@
+
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Java / Maven
+target/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Build outputs
+build/
+dist/
+
+# Logss
+*.log
+npm-debug.log*
+
+# Operating system
+.DS_Store
+Thumbs.db
